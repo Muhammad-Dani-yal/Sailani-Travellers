@@ -1,0 +1,501 @@
+Index.html Starts */ .manrope {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.top-header {
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+.heading-top {
+    flex: 1;
+    text-align: center;
+    padding: 8px;
+    cursor: default;
+}
+
+.custom-navbar {
+    background-color: #1f4bc4;
+}
+
+.nav-item-custom {
+    color: white !important;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.nav-item-custom:hover {
+    background-color: white;
+    color: #1f4bc4 !important;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .heading-top h1 {
+        font-size: 16px;
+    }
+
+    .nav-item-custom {
+        margin: 5px 0;
+        text-align: center;
+    }
+}
+
+.logo img {
+    width: 100px;
+}
+
+.logo {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.heading-top {
+    flex: 1;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    text-align: center;
+    padding: 20px 20px;
+}
+
+h1 {
+    font-weight: 300;
+    justify-content: center;
+    color: black;
+
+}
+
+.navBar {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 10px 10px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1f4bc4;
+}
+
+.navBar a {
+    text-decoration: none;
+    flex: 1;
+    outline: none;
+    padding: 5px 5px;
+    color: whitesmoke;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.navBar a:hover {
+    opacity: 0.3;
+    transition: 0.3s ease;
+}
+
+.introHead {
+    letter-spacing: 2.5px;
+}
+
+.main-content {
+    padding: 50px 0px;
+}
+
+.carousel-img {
+    height: 700px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.carousel-caption h2 {
+    font-size: 30px;
+}
+
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 250px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 16px;
+    }
+}
+
+.container {
+    padding: 50px 0px;
+}
+
+.heading-2 {
+    font-family: Manrope;
+    color: #1f4bc4;
+    font-size: 40px;
+    font-weight: 300;
+    margin: 0px 120px;
+}
+
+hr {
+    margin: 9px 100px;
+}
+
+.container-1 {
+    padding: 20px 0px;
+    text-align: center;
+}
+
+.disCard {
+    display: flex;
+    padding: 20px 20px;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card:hover .card-text {
+    opacity: 1;
+}
+
+.iconImg {
+    font-size: 50px;
+}
+
+.container-3 h2 {
+    text-align: center;
+    font-family: Manrope;
+    color: #1f4bc4;
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 2.5px;
+}
+
+.services-cus {
+    background-color: lab(93.15% 2.02 0.71 / 0.596);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.container-3 hr {
+    margin: 9px 500px;
+}
+
+.container-5 h2 {
+    font-family: Manrope;
+    color: #1f4bc4;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-weight: 300;
+    text-align: center;
+}
+
+.container-5 hr {
+    margin: 9px 500px;
+
+}
+
+.site-footer {
+    background-color: #ffffff;
+    color: #222;
+    padding: 50px 20px 20px;
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-text {
+    color: #1f4bc4;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+.footer-box a {
+    display: block;
+    color: #222;
+    text-decoration: none;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #1f4bc4;
+    transform: translateX(5px);
+}
+
+.social-icons a {
+    font-size: 20px;
+    margin-right: 10px;
+    color: #222;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #1f4bc4;
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* Index.html Ends */
+/* International pkg Starts */
+video {
+    width: 100%;
+    height: 100vh;
+}
+
+.container-Int-1 h1 {
+    color: #1f4bc4;
+    margin: 70px 120px;
+    letter-spacing: 1px;
+    font-family: Manrope;
+
+}
+
+.container-Int-1 hr {
+    margin-bottom: 50px;
+}
+
+.travel-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.travel-card {
+    flex: 1;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.travel-img {
+    width: 100%;
+}
+
+.travel-content {
+    padding: 15px;
+}
+
+.travel-title {
+    margin: 0 0 10px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.travel-btns {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.travel-btn {
+    background: #1f4bc4;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+}
+
+.travel-btn:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+    .travel-card {
+        width: 48%;
+    }
+}
+
+@media (max-width: 600px) {
+    .travel-card {
+        width: 100%;
+    }
+}
+
+/* International pkg Ends */
+/* Contact Us Starts */
+.form-box {
+    width: 400px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-box h1 {
+    text-align: center;
+    padding: 20px 0px;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 5px;
+    margin-bottom: 12px;
+    margin: 10px 0px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #1f4bc4;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.hidden {
+    display: none;
+}
+
+.msg {
+    display: none;
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: none;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+
+/* Contact Us Ends */
+/* About Starts */
+.container-about-1 {
+    font-size: 70px;
+    text-align: center;
+    color: #1f4bc4;
+}
+
+.hr-line {
+    margin: 20px 300px;
+
+}
+
+/* About Ends */
+/* Local Packages Starts */
+.main-pic {
+    width: 100%;
+}
+
+.main-pic img {
+    width: 100%;
+}
+
+/* Local Packages Ends */
+/* Umrah Packages Starts */
+.umrah-img1 {
+    width: 100%;
+}
+
+.umrah-img1 img {
+    width: 100%;
+}
+
+/* Umrah Packages Ends
